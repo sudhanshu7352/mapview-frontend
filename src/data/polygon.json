@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {  "name": "Montana",
+        "description": "US population density: 6.858 people per square mile" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [72.85, 19.0],
+            [72.90, 19.0],
+            [72.90, 19.05],
+            [72.85, 19.05],
+            [72.85, 19.0]
+          ]
+        ]
+      }
+    }
+  ]
+}

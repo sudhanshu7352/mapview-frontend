@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Jazz Night at Black Cat",
+        "description": "Jazz-influenced hip hop artist Muhsinah performing at Black Cat, 9 PM. $12 entry."
+      },
+      "geometry": { "type": "Point", "coordinates": [77.2090, 28.6139] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2, "name": "Point B", "description": "warehouse" },
+      "geometry": { "type": "Point", "coordinates": [72.8777, 19.0760] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 3, "name": "Point C", "description": "store" },
+      "geometry": { "type": "Point", "coordinates": [88.3639, 22.5726] }
+    }
+  ]
+}
