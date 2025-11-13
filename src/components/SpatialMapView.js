@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useRef } from "react";
-import { MapContainer, TileLayer, GeoJSON, Marker, Popup, useMapEvents, LayerGroup } from "react-leaflet";
+import { MapContainer, TileLayer, GeoJSON, useMapEvents } from "react-leaflet";
 import L from "leaflet";
 import { useSpatialData } from "../hooks/useSpatialData";
 
